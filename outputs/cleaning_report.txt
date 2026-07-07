@@ -1,0 +1,19 @@
+Loaded raw data: 510 rows, 12 columns
+Removed 10 duplicate rows (rows before=510, after=500)
+Standardized text columns (trimmed spaces, consistent capitalization)
+
+Missing values BEFORE cleaning:
+attendance_percentage    15
+previous_score           15
+parental_education       15
+dtype: int64
+Filled missing values in 'attendance_percentage' with median = 83.30
+Filled missing values in 'previous_score' with median = 67.00
+Filled missing values in 'parental_education' with mode = 'High School'
+
+Total missing values AFTER cleaning: 0
+Clipped out-of-range numeric values to valid limits (0-100 / 0-24 hrs)
+Confirmed correct numeric data types for numeric columns
+
+Final cleaned dataset shape: 500 rows, 12 columns
+Cleaned dataset saved to: data/student_data_cleaned.csv
