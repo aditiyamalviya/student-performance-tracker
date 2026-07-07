@@ -12,9 +12,9 @@ interactive dashboard.
 
 | Field              | Value                        |
 |--------------------|-------------------------------|
-| **Intern ID**      | `<CITS6393>`       |
-| **Full Name**      | `<Aditiya Malviya>`       |
-| **No. of Weeks**   | `<4 Weeks>`               |
+| **Intern ID**      | `CITS6393`       |
+| **Full Name**      | `Aditiya Malviya`       |
+| **No. of Weeks**   | `4 Weeks`               |
 | **Project Name**   | Student Performance Tracker   |
 | **Project Scope**  | A Data Science & Analytics project that performs data cleaning, exploratory data analysis (EDA), visualization, and machine learning (regression + classification) on student academic data, presented through an interactive Streamlit dashboard. |
 
